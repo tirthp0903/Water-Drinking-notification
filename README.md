@@ -1,4 +1,4 @@
-# 💧 Water Drinking Reminder
+# 💧 Water Drinking Reminder Python
 
 ## 📌 About Project
 Water Drinking Reminder is a simple Python application that reminds users to drink water through desktop notifications. It sends automatic reminders to help users stay hydrated.
