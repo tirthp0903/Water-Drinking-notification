@@ -25,5 +25,6 @@ The application displays desktop notifications:
 The program sends 3 notifications automatically.
 
 ## 👨‍💻 Author
-Tirth Patel
+Tirth Patel, 
+
 Created as a Python Mini Project.
